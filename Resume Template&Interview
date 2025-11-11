@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>工程師必勝履歷與面試包｜3 天打造讓 HR 一眼愛上的履歷</title>
+  <meta name="description" content="專為半導體/設備/製程/自動化工程師打造：履歷模板、面試 Q&A、求職信、常見陷阱題解析與關鍵字表。限時優惠，下載即用。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="工程師必勝履歷與面試包" />
+  <meta property="og:description" content="3 天打造讓 HR 一眼愛上的履歷：模板 + 面試 Q&A + 求職信。限時優惠中！" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1600&auto=format&fit=crop" />
+  <meta property="og:locale" content="zh_TW" />
+  <!-- GA4 / FB Pixel（請替換 ID） -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXX');</script>
+  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod? n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','XXXXXXXXXX');fbq('track','PageView');</script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=XXXXXXXXXX&ev=PageView&noscript=1"/></noscript>
+
+  <style>
+    :root{
+      --bg:#0b1220;--bg2:#0a0f1a;--card:#111a2b;--text:#e6edf7;--muted:#98a6bf;--brand:#5cc8ff;--brand2:#7af0c1;--accent:#ffd166;--ok:#7af0c1;--warn:#ffb25e;--danger:#ff6b6b;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:radial-gradient(1200px 600px at 10% -10%,rgba(92,200,255,.12),transparent 60%),radial-gradient(900px 500px at 100% 0%,rgba(122,240,193,.10),transparent 60%),linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,"Microsoft JhengHei",Helvetica,Arial}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1120px;margin:0 auto;padding:24px}
+    .topbar{position:sticky;top:0;z-index:60;background:rgba(8,12,20,.6);backdrop-filter:blur(10px);border-bottom:1px solid #1e2b43}
+    .topbar-inner{display:flex;align-items:center;justify-content:space-between}
+    .logo{display:flex;gap:10px;align-items:center}
+    .logo-badge{width:30px;height:30px;border-radius:10px;background:conic-gradient(from 0deg,var(--brand),var(--brand2));display:grid;place-items:center;color:#07121f;font-weight:900}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand2));color:#08121e;font-weight:800;letter-spacing:.2px;box-shadow:0 10px 28px rgba(92,200,255,.25);transition:transform .08s ease, box-shadow .2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(92,200,255,.35)}
+    .btn-ghost{padding:10px 16px;border-radius:12px;border:1px solid #2a3a5a;color:var(--text);background:rgba(255,255,255,.02)}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#0e223d;border:1px solid #2d4e79;color:#cfe6ff;font-size:12px}
+    .muted{color:var(--muted)}
+    .card{background:linear-gradient(180deg,#101a2d,#0b1426);border:1px solid #223458;border-radius:18px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+    .surface{background:rgba(255,255,255,.02);border:1px solid #1f2c47;border-radius:16px;padding:16px}
+
+    /* HERO */
+    .hero{padding:64px 0 20px}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+    .hero h1{font-size:44px;line-height:1.05;margin:0 0 10px}
+    .sub{font-size:18px}
+    .hero-media{position:relative}
+    .hero-img{width:100%;border-radius:16px;border:1px solid #223458}
+    .floating{position:absolute;right:-12px;bottom:-12px;padding:12px 14px;border-radius:14px;background:#0e1830;border:1px solid #2a3a5a;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+    .price{display:flex;align-items:center;gap:12px;margin:12px 0 18px}
+    .price s{color:#9fb1c8}
+    .price strong{font-size:30px;color:var(--ok)}
+    .timer{display:flex;gap:8px;align-items:center;color:#ffd9a0}
+
+    /* TRUST BAR */
+    .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .trust .surface{display:flex;gap:10px;align-items:center}
+    .trust svg{flex:0 0 20px}
+
+    /* WAVER */
+    .wave{width:100%;display:block;opacity:.6}
+
+    /* GRIDS */
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+
+    /* PROGRESS */
+    .progress{height:10px;border-radius:999px;background:#0e1a2e;border:1px solid #243a60;overflow:hidden}
+    .progress>span{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--brand2))}
+
+    /* FAQ */
+    details{background:linear-gradient(180deg,#0f1a2d,#0b1324);border:1px solid #203255;border-radius:14px;padding:14px}
+    details+details{margin-top:10px}
+    summary{cursor:pointer;font-weight:700}
+
+    /* STICKY CTA (mobile) */
+    .sticky-cta{position:sticky;bottom:0;z-index:55;background:linear-gradient(180deg,rgba(11,18,32,.3),rgba(11,18,32,.85));backdrop-filter:blur(8px);border-top:1px solid #1d2a43}
+    .sticky-cta .inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 24px}
+
+    /* RESPONSIVE */
+    @media (max-width: 980px){
+      .hero-grid,.grid-3,.grid-2{grid-template-columns:1fr}
+      .hero h1{font-size:34px}
+    }
+    /* 影像淡入動畫 */
+  .fade-in{opacity:0;transform:translateY(6px);transition:opacity .6s ease,transform .6s ease}
+  .fade-in.loaded{opacity:1;transform:none}
+    /* 手機優化（<=640px） */
+    @media (max-width:640px){
+      /* 全域間距與字級 */
+      .container{max-width:100%;padding:18px 16px}
+      h1,h2{margin:0 0 10px}
+      h2{font-size:20px}
+      p,li{font-size:15px;line-height:1.7}
+
+      /* HERO 區 */
+      .hero{padding:22px 0 8px}
+      .hero-grid{grid-template-columns:1fr;gap:14px}
+      .hero h1{font-size:24px;line-height:1.25;letter-spacing:.2px}
+      .sub{font-size:14px}
+      .floating{display:none}
+
+      /* 價格與倒數：直式堆疊、留白更大 */
+      .price{gap:8px;margin:10px 0 12px}
+      .price strong{font-size:22px}
+      .price s{font-size:12px}
+      .timer{font-size:12px}
+
+      /* 標籤列：可橫向滑動，避免擁擠換行 */
+      .badge{white-space:nowrap}
+      .hero div[style*="flex-wrap:wrap"]{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;gap:8px;-webkit-overflow-scrolling:touch}
+
+      /* 行動按鈕：主按鈕全寬，次要按鈕隱藏以減少訊噪 */
+      .btn,.btn-ghost{width:100%;justify-content:center}
+      .hero .btn-ghost{display:none}
+      .topbar .btn{display:none}
+      #top-timer{display:none}
+
+      /* 信任列：改為可橫向滑動卡片，避免首屏過長 */
+      .trust{display:flex;overflow-x:auto;gap:10px;padding-bottom:6px}
+      .trust .surface{min-width:72%;flex:0 0 auto}
+
+      /* 卡片/網格縮排 */
+      .grid-2,.grid-3{grid-template-columns:1fr;gap:12px}
+      .card{padding:14px;border-radius:14px}
+      .surface{padding:12px;border-radius:12px}
+
+      /* 列表間距更易讀 */
+      li{margin:6px 0}
+      details{padding:12px}
+      summary{font-size:16px}
+      img{height:auto;max-width:100%}
+
+      /* Sticky CTA 與底部安全區 */
+      .sticky-cta .inner{padding:10px 14px}
+      body{padding-bottom:72px}
+    }
+      .hero{padding:28px 0 10px}
+      .hero h1{font-size:26px;line-height:1.2}
+      .sub{font-size:15px}
+      .floating{display:none}
+      .price strong{font-size:24px}
+      .price s{font-size:13px}
+      .timer{font-size:13px}
+      .grid-2,.grid-3{gap:12px}
+      .card{padding:14px;border-radius:14px}
+      .surface{padding:12px;border-radius:12px}
+      /* 行動版 CTA：按鈕全寬、好點擊 */
+      .btn,.btn-ghost{width:100%;justify-content:center}
+      .topbar .btn{display:none}       /* 精簡頂部，避免擠壓 */
+      #top-timer{display:none}
+      /* 列表間距更易讀 */
+      li{margin:6px 0}
+      details{padding:12px}
+      summary{font-size:16px}
+      img{height:auto;max-width:100%}
+    }
+  </style>
+</head>
+<body>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="logo">
+        <div class="logo-badge">EH</div>
+        <div>
+          <strong>EngineerHub</strong><br/>
+          <small class="muted">工程師必勝履歷與面試包</small>
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center">
+        <span class="btn-ghost" id="top-timer">限時優惠倒數：--:--:--</span>
+        <a class="btn" href="https://engineerhub.gumroad.com/l/npldz" target="_blank" rel="nofollow noopener"> 購買</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>3 天打造讓 HR 一眼愛上的履歷<br/><span style="background:linear-gradient(135deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent">工程師專用 履歷 × 面試 完整工具包</span></h1>
+        <p class="sub muted">半導體／設備／製程／自動化工程師適用。模板可直接套用，題庫與求職信一站打包。</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 6px">
+          <span class="badge">🎯 ATS 關鍵字對齊</span>
+          <span class="badge">🧰 Word / PDF 可編輯</span>
+          <span class="badge">📈 KPI 量化句型</span>
+        </div>
+        <div class="price"><s>原價 NT$ 999</s><strong>限時 NT$ 699</strong><span class="muted">（前 50 名）</span></div>
+        <div class="timer" id="hero-timer">倒數計時：--天 --:--:--</div>
+        <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="https://engineerhub.gumroad.com/l/npldz" target="_blank" rel="nofollow noopener">立即搶購</a>
+          <a class="btn-ghost" href="#why">了解痛點</a>
+          <a class="btn-ghost" href="#what">看內容</a>
+        </div>
+        <div class="surface" style="margin-top:16px">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <div class="muted">名額進度（前 50 名）：<b id="quota-text">— / 50</b></div>
+            <div style="min-width:42%" class="progress"><span id="quota-bar" style="width:0%"></span></div>
+          </div>
+        </div>
+         <div class="grid-3" style="margin-top:14px">
+        <div class="card"><b>一年內免費更新</b><br/><span class="muted">新題庫上線自動通知</span></div>
+        <div class="card"><b>即刻下載</b><br/><span class="muted">付款後立刻取得檔案</span></div>
+        <div class="card"><b>安全付款</b><br/><span class="muted">Gumroad 結帳安心保障</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img class="hero-img" src="https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc?q=80&w=1400&auto=format&fit=crop" alt="工程師履歷示意"/>
+        <div class="floating">
+          <b>包含 10+ 模板 / 80+ 題庫</b><div class="muted">履歷、自傳、求職信、情境題</div>
+        </div>
+      </div>
+    </div>
+    <svg class="wave" height="40" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0,0 C300,90 900,0 1200,80 L1200,0 L0,0 Z" fill="rgba(122,240,193,.12)"></path></svg>
+  </header>
+
+  <!-- 痛點區 -->
+  <section id="why">
+    <div class="container">
+      <h2>你是不是也遇到這些卡關？</h2>
+      <p class="muted">用一套適合工程師的語言與版型，才是加速錄取的關鍵。</p>
+      <div class="grid-3" style="margin-top:14px">
+        <div class="card"><b>履歷沒回音</b><br/><span class="muted">投了 30 封履歷卻沒有面試？關鍵在關鍵字與排版訊噪。</span></div>
+        <div class="card"><b>面試被問倒</b><br/><span class="muted">技術很強，但臨場表達不到位？需要可複誦的結構答題模版。</span></div>
+        <div class="card"><b>跨領域 / 轉外商</b><br/><span class="muted">不確定如何翻譯價值？我們把「技術語」轉成「商務語」。</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 內容區（你會得到什麼？） -->
+  <section id="what">
+    <div class="container">
+      <h2>你會得到什麼？</h2>
+      <div class="grid-2" style="margin-top:12px">
+        <div class="card"><b>履歷模板包（中/英）</b><ul style="margin:8px 0 0 18px"><li>工程師專屬版面（HR 易讀）</li><li>KPI 量化句型（良率、成本、稼動）</li><li>Word / PDF 直接編輯</li></ul></div>
+        <div class="card"><b>面試 Q&A 題庫（80+）</b><ul style="margin:8px 0 0 18px"><li>設備 / 製程常見題</li><li>STAR / SCQA 試答</li><li>反問面試官 20 問</li></ul></div>
+        <div class="card"><b>求職信 & LinkedIn 模板</b><ul style="margin:8px 0 0 18px"><li>外商申請常用語</li><li>冷信 / 內推多情境</li><li>可直接複製貼上</li></ul></div>
+        <div class="card"><b>關鍵字與陷阱題清單</b><ul style="margin:8px 0 0 18px"><li>ATS 關鍵字分類（職能×產線）</li><li>跳槽 / 離職動機話術</li><li>薪資談判框架</li></ul></div>
+      </div>
+      <div class="surface" style="margin-top:16px"><b>贈品｜面試關鍵字速查表</b>：蒐集 200+ 常用動詞與績效用語，面試前 10 分鐘暖機必備。</div>
+    </div>
+  </section>
+
+  <!-- 你的實際內容：產品內容 + 學習重點（置於「你會得到什麼？」之後） -->
+  <section id="content">
+    <div class="container">
+      <h2>📂 產品內容包含</h2>
+      <div class="grid-2" style="margin-top:16px">
+        <div class="card">
+          <ol style="margin-left:18px;line-height:1.6">
+            <li>中文履歷 & 英文履歷模板（Word + PDF 示範）</li>
+            <li>面試問題 Q&A 整理（含中英實戰例句、自我介紹、常見問題）</li>
+            <li>求職進度追蹤表（Excel，自動統計）</li>
+            <li>Cover Letter 中英文模板（快速套用）</li>
+            <li>加值資料包：
+              <ul style="margin-left:16px;list-style-type:'－'">
+                <li>非頂大如何補強背景？</li>
+                <li>面試流程與 NG 行為總整理</li>
+                <li>推薦工程師自學資源</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>🧠 你將學到</h3>
+          <ul style="margin-left:18px;line-height:1.8">
+            <li>如何用 STAR 法則精準描述經歷</li>
+            <li>面試中如何展現解決問題的能力</li>
+            <li>如何從 0 建立專業的履歷與求職流程</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 實戰見證 + 社群回饋圖片 -->
+  <section id="proof">
+    <div class="container">
+      <h2>實戰見證</h2>
+      <div class="grid-3" style="margin-top:12px">
+        <div class="card"><b>Winbond → TEL（薪資 +40%）</b><p class="muted">「把維修成果量化後，面試超有感，成功拿到更高 Offer！」</p></div>
+        <div class="card"><b>新人 → 外商 CE</b><p class="muted">「英文履歷+求職信一次就過，兩週內安排 3 場面試。」</p></div>
+        <div class="card"><b>設備 → 製程轉職</b><p class="muted">「情境題練熟後，溝通順很多，主管直接點頭。」</p></div>
+      </div>
+  </section>
+
+  <!-- 價格 / 安心承諾 -->
+  <section id="pricing">
+    <div class="container">
+      <h2>限時優惠</h2>
+      <div class="grid-2" style="margin-top:12px">
+        <div class="card">
+          <div style="display:flex;align-items:end;gap:12px"><span style="color:#9fb1c8;text-decoration:line-through">原價 NT$ 999</span><span style="font-size:40px;color:var(--ok);font-weight:900">NT$ 699</span></div>
+          <p class="muted">優惠採每週 7 天倒數或滿 50 名即恢復原價。</p>
+          <ul style="margin:8px 0 0 18px"><li>完整工具包（模板＋題庫＋信件）</li><li>一年內免費更新</li><li>下載即用｜手機/電腦皆可</li></ul>
+          <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="https://engineerhub.gumroad.com/l/npldz" target="_blank" rel="nofollow noopener">立即搶購</a><a class="btn-ghost" href="#faq">常見問題</a></div>
+        </div>
+        <div class="card">
+          <b>購買後 Email 自動寄送</b>
+          <div class="surface" style="margin-top:8px">
+            完成付款後，Gumroad 會自動將下載連結寄到你的信箱；後續任何更新也會主動通知。若有問題可直接回信或私訊 IG，我會親自協助。
+          </div>
+          <div class="surface" style="margin-top:8px"><b>安全與權益</b><ul style="margin:8px 0 0 18px"><li>Gumroad 安全付款</li><li>檔案更新通知</li><li>檔案問題 48 小時內協助</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <h2>常見問題</h2>
+      <details><summary>不是半導體產業也能用嗎？</summary><p class="muted">可以。模板以「工程師職能」為核心，機械、自動化、軟硬體相關職位亦可調整套用。</p></details>
+      <details><summary>檔案是什麼格式？需要安裝什麼？</summary><p class="muted">Word（.docx）與 PDF，任何常見讀取工具皆可使用。</p></details>
+      <details><summary>可以退款嗎？</summary><p class="muted">屬於可複製的數位內容，原則上不提供退款；若檔案瑕疵導致無法使用，請來信協助處理。</p></details>
+    </div>
+  </section>
+
+  <!-- Sticky CTA（手機） -->
+  <div class="sticky-cta">
+    <div class="inner container">
+      <div class="muted" id="sticky-text">限時 NT$699・名額剩餘 — / 50</div>
+      <a class="btn" href="https://engineerhub.gumroad.com/l/npldz" target="_blank" rel="nofollow noopener">購買</a>
+    </div>
+  </div>
+
+  <footer class="container" style="color:#9fb1c8;padding:40px 24px">© <span id="year"></span> EngineerHub. All rights reserved.</footer>
+
+  <script>
+    // 7 天倒數（每次載入自動重設），並同步三處顯示
+    const deadline = new Date(Date.now() + 7*24*60*60*1000);
+    const pad = n=>String(n).padStart(2,'0');
+    const $top = document.getElementById('top-timer');
+    const $hero = document.getElementById('hero-timer');
+    const $quotaText = document.getElementById('quota-text');
+    const $quotaBar = document.getElementById('quota-bar');
+    const $stickyText = document.getElementById('sticky-text');
+
+    function tick(){
+      const diff = Math.max(0, deadline - Date.now());
+      const d = Math.floor(diff/(1000*60*60*24));
+      const h = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+      const m = Math.floor((diff%(1000*60*60))/(1000*60));
+      const s = Math.floor((diff%(1000*60))/1000);
+      if($top) $top.textContent = `限時優惠倒數：${d}天 ${pad(h)}:${pad(m)}:${pad(s)}`;
+      if($hero) $hero.textContent = `倒數計時：${d} 天 ${pad(h)}:${pad(m)}:${pad(s)}`;
+    }
+    setInterval(tick,1000); tick();
+
+    // 名額進度（示意：依時間推進）
+    const TOTAL = 50;
+    function updateQuota(){
+      // 依倒數進度估算售出數（示意用，可改成後端回傳）
+      const full = 7*24*60*60*1000;
+      const remainMs = Math.max(0, deadline - Date.now());
+      const sold = Math.min(TOTAL-1, Math.floor((1 - remainMs/full) * TOTAL * 0.8) + 8); // 8 起跳到 49 之間
+      const pct = Math.round((sold/TOTAL)*100);
+      if($quotaText) $quotaText.textContent = `${sold} / ${TOTAL}`;
+      if($quotaBar) $quotaBar.style.width = pct + '%';
+      if($stickyText) $stickyText.textContent = `限時 NT$699・名額剩餘 ${Math.max(0,TOTAL-sold)} / ${TOTAL}`;
+    }
+    setInterval(updateQuota,3000); updateQuota();
+
+    // 年份
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
